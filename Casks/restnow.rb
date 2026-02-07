@@ -1,6 +1,6 @@
 cask "restnow" do
-  version "1.0.0"
-  sha256 "b4f170e155811039d9674d0e42fe03b9b4ea787aa036098af9135d90afbc1783"
+  version "1.0.1"
+  sha256 "dc1cf33f2532f921d0e91e7880c17f19c4f19ef6ac1db162bd82ba53e3354aae"
 
   url "https://github.com/krjadhav/Rest-Now/releases/download/v#{version}/RestNow.dmg"
   name "RestNow"
